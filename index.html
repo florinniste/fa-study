@@ -465,6 +465,11 @@ body.home #crumb .cr2 #mnu{margin-left:auto}
 @media(min-width:1000px){.hmc b{font-size:19px}.hmc span{font-size:15px}}
 
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+/* fill any gap above the fixed header (in-app viewers with a hidden toolbar) */
+@media(max-width:999px){#crumb::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:100vh;background:var(--g);pointer-events:none}}
+/* closed drawer: no shadow peeking at the right edge */
+@media(max-width:999px){.modes{box-shadow:none!important;visibility:hidden;transition:transform .22s ease,visibility 0s .22s!important}body.mopen .modes{visibility:visible;box-shadow:-8px 0 30px rgba(0,0,0,.3)!important;transition:transform .22s ease!important}}
 </style><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Fin. Accounting"><meta name="theme-color" content="#0b5d63"></head><body>
 <header><div class="in">
 <h1>Financial Accounting</h1>
