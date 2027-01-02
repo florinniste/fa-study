@@ -1647,4 +1647,4 @@ document.getElementById("card").addEventListener("click",ev=>{const b=ev.target.
 {const ob=new MutationObserver(()=>crumbH());ob.observe(document.getElementById("card"),{childList:true,subtree:true,attributes:true,attributeFilter:["aria-selected"]});addEventListener("scroll",crumbS,{passive:true});document.getElementById("crumb").addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));crumbH()}
 
 }
-</script><script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></body></html>
+</script><script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>r.update()).catch(()=>{});let rl=0;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(!rl){rl=1;location.reload()}}))</script></body></html>
