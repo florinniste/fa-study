@@ -470,106 +470,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:999px){#crumb::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:100vh;background:var(--g);pointer-events:none}}
 /* closed drawer: no shadow peeking at the right edge */
 @media(max-width:999px){.modes{box-shadow:none!important;visibility:hidden;transition:transform .22s ease,visibility 0s .22s!important}body.mopen .modes{visibility:visible;box-shadow:-8px 0 30px rgba(0,0,0,.3)!important;transition:transform .22s ease!important}}
-
-/* ===== My Day style (2 Jan 2027) ===== */
-:root{--g:light-dark(#0b6b57,#5cc2a6)!important;--gs:light-dark(#e3f1ed,#1c332d)!important;--b:var(--g)!important;--bs:var(--gs)!important;--red:light-dark(#14171a,#eceff1)!important;--ink:light-dark(#14171a,#eceff1)!important;--mut:light-dark(#5b6268,#a3abb1)!important;--line:light-dark(#e6e8ea,#2a2f33)!important;--bg:light-dark(#fff,#111416)!important;--card:var(--bg)!important;--soft:light-dark(#f4f5f6,#1b1f22);--on:light-dark(#fff,#0c1a16);--ac:var(--g)!important;--acs:var(--gs)!important;--acl:light-dark(#cfe5de,#2a4a41)!important;--c3:var(--g)!important;--c3s:transparent!important;--c3l:var(--line)!important;--y:var(--soft)!important;--th:var(--soft)!important}
-body{background:var(--bg)!important;color:var(--ink)}
-/* header: white, green title, soft fade below */
-#crumb{background:var(--bg)!important;color:var(--ink)!important;border-bottom:0!important;box-shadow:none!important}
-#crumb::after{content:"";position:absolute;left:0;right:0;top:100%;height:10px;background:linear-gradient(var(--bg),transparent);pointer-events:none}
-@media(max-width:999px){
- #crumb::before{background:var(--bg)!important}
- #crumb .cr1 .cm{color:var(--g)!important;font-weight:700!important;font-size:19px!important;letter-spacing:-.01em}
- #crumb .cm::before{content:""!important}
- #crumb .cs{background:var(--gs)!important;color:var(--g)!important;border-radius:16px!important;padding:3px 12px!important;font-size:14px!important;font-weight:600!important}
- #crumb .cr3 .cp,#crumb .cr3 .cp *{color:var(--mut)!important;font-weight:500!important}
- #crumb #mnu,#mbk{display:none!important}
- body.home #crumb .cr1 .cm{font-size:28px!important;font-weight:800!important;letter-spacing:-.02em}
- body.home #crumb .cm{font-size:0!important}
- body.home #crumb .cm::before{content:"Financial Accounting"!important;font-size:28px;font-weight:800}
- body.home #crumb .cr2{display:none!important}
- .modes{display:none!important}
- body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))!important}
-}
-/* bottom menu, like My Day */
-#bnav{display:none}
-@media(max-width:999px){
- #bnav{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:58;background:var(--bg);grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -1px 0 var(--line)}
- #bnav button{min-height:40px;border:0;border-radius:20px;background:none;color:light-dark(#24423a,#d5e8e2);font:600 13px Inter,sans-serif;padding:0 2px;white-space:nowrap;cursor:pointer}
- #bnav [aria-current]{background:var(--g);color:var(--on)}
-}
-@media(max-width:374px){#bnav button{font-size:12px}}
-/* desktop header: white with underline tabs */
-@media(min-width:1000px){
- header{background:var(--bg)!important;color:var(--ink)!important;border-bottom:1px solid var(--line)}
- header h1{color:var(--g)!important;font-weight:800!important}
- header .modes button{color:var(--mut)!important;background:none!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important}
- header .modes button[aria-pressed=true]{color:var(--g)!important;border-bottom-color:var(--g)!important;font-weight:700!important}
- header .modes button::after{display:none!important}
- #crumb .cm{color:var(--g)!important}
- #crumb .cs{background:var(--gs)!important;color:var(--g)!important;border-radius:16px!important}
-}
-/* sub menus: soft grey pills, filled green when chosen */
-.chip,#files .chip,.fsg button,#stm .fsg button,#tools .chip{background:var(--soft)!important;border:0!important;color:var(--ink)!important;border-radius:12px!important;box-shadow:none!important}
-.chip[aria-pressed=true],.fsg button[aria-selected=true],#stm .fsg button[aria-selected=true],#stm .fsg button[aria-pressed=true]{background:var(--g)!important;color:var(--on)!important}
-.fsg button span,.chip .tn,.fsg .tn{color:inherit!important}
-/* answers as list rows with a ring */
-.opts{gap:0!important}
-.opt{border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;background:none!important;padding:13px 2px!important;min-height:52px}
-.opts .opt:last-child{border-bottom:1px solid var(--line)!important}
-.opt .l{width:26px!important;height:26px!important;border:1.8px solid var(--mut)!important;color:var(--mut)!important;font-size:13px!important}
-.opt.ok .l{background:var(--g)!important;border-color:var(--g)!important;color:var(--on)!important}.opt.ok{color:var(--g)!important;font-weight:600}
-.opt.bad .l{background:var(--bad)!important;border-color:var(--bad)!important;color:#fff!important}.opt.bad{color:var(--bad)!important}
-.q{color:var(--ink)!important;font-weight:600!important}
-.meta span{background:var(--gs)!important;color:var(--g)!important;border-radius:14px!important}
-.ans{background:var(--soft)!important;border-radius:14px!important}
-/* buttons */
-.btn{border:0!important;border-radius:12px!important;background:var(--gs)!important;color:var(--g)!important;min-height:46px}
-.btn.pri{background:var(--g)!important;color:var(--on)!important}
-.btn:disabled{opacity:.45}
-/* score and map */
-.score,.map{background:var(--soft)!important;border:0!important;border-radius:14px!important}
-/* theory: list rows, no boxes */
-.tpane{background:none!important;padding:0!important;border:0!important}
-details.thd{border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;background:none!important;box-shadow:none!important;margin:0!important}
-.tpane details.thd:last-of-type{border-bottom:1px solid var(--line)!important}
-.thd>summary{background:none!important;color:var(--ink)!important;font-weight:500!important;font-size:16px!important;padding:14px 2px!important;border:0!important;border-radius:0!important}
-.thd>summary *{color:inherit!important}
-.thd[open]>summary{background:none!important;color:var(--g)!important;font-weight:700!important}
-.thd>summary::after{color:var(--mut)!important}
-.thd[open]>summary::after{color:var(--g)!important}
-.thb{padding:0 2px 16px!important;background:none!important;border:0!important}
-.thx>summary .tht{font-weight:700}
-.toq{border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;margin:0!important;background:none!important}
-.toq>summary{padding:12px 2px!important;font-weight:500!important}
-.toq[open]>summary{background:none!important;border:0!important;color:var(--g)!important;font-weight:700!important}
-.tdf>b{color:var(--g)!important}
-/* home, like My Day */
-#home{max-width:960px!important;padding-top:10px!important}
-.hmh{display:none}
-.mdc{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:var(--gs);color:var(--ink);border:0;border-radius:14px;padding:14px 16px;margin:2px 0 18px;font:inherit;cursor:pointer}
-.mdc span{flex:1}.mdc small{display:block;color:var(--mut);font-size:14px}.mdc b{display:block;font-weight:700;color:var(--g);font-size:17px}.mdc svg{width:22px;height:22px;color:var(--g)}
-.mds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}.mds div{font-size:14px;color:var(--mut)}.mds b{display:block;font-size:30px;line-height:1.1;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
-.mdb{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:-10px 0 24px}.mdb i{display:block;height:100%;background:var(--g);border-radius:4px}
-.mdh{font-size:15px;font-weight:600;margin:0 0 6px;color:var(--ink)}
-.mdl{display:grid}.mdi{width:100%;display:flex;align-items:center;gap:12px;border:0;border-top:1px solid var(--line);background:none;padding:14px 0;text-align:left;font:inherit;color:var(--ink);cursor:pointer}
-.mdl .mdi:last-child{border-bottom:1px solid var(--line)}
-.mdi .ic{width:40px;height:40px;border-radius:50%;background:var(--gs);color:var(--g);display:grid;place-items:center;flex:none}.mdi .ic svg{width:21px;height:21px}
-.mdi span{flex:1}.mdi b{display:block;font-size:16px;font-weight:600}.mdi small{display:block;font-size:14px;color:var(--mut);margin-top:2px;line-height:1.35}.mdi>svg{width:20px;height:20px;color:var(--mut);flex:none}
-svg.i{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-@media(min-width:1000px){.mds b{font-size:36px}}
-
-@media(max-width:999px){
- #crumb.on .cr1 .cm,#crumb .cr1 .cm{color:var(--g)!important}
- body.home #crumb.on .cr1 .cm::before{color:var(--g)}
- #bnav{gap:2px;padding-left:4px;padding-right:4px}
-}
-
-@media(max-width:999px){
- body.home #crumb.on .cr1 .cm,body.home #crumb .cr1 .cm{font-size:0!important}
- body.home #crumb.on .cr1 .cm::before{content:"Financial Accounting"!important;font-size:28px!important;font-weight:800;letter-spacing:-.02em}
- body.home #crumb.on .cr1+.cr2,body.home #crumb.on .cr2,body.home #crumb.on .cr3{display:none!important}
-}
 </style><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Fin. Accounting"><meta name="theme-color" content="#0b5d63"></head><body>
 <header><div class="in">
 <h1>Financial Accounting</h1>
@@ -1723,30 +1623,14 @@ const hb=document.createElement("button");hb.id="homeb";hb.type="button";hb.text
 const C=[["theory","Theory","Every topic explained, with its definitions and open questions"],["mcq","Multiple choice","Test yourself topic by topic, with the rule and the trap explained"],["case","Case studies","Short cases with a model answer: issue, rule, application"],["build","Build the statements","Step-by-step exercises: transactions, balance sheet, P&L, cash flow, checks"],["table","Formula sheet","Every ratio as a formula, with what it means"]];
 const NM={theory:"Theory",mcq:"Multiple choice",case:"Case studies",build:"Build the statements",table:"Formula sheet"};
 const hm=document.createElement("section");hm.id="home";hm.hidden=true;mn.before(hm);
-const draw=()=>{if(window.__mdHome)window.__mdHome()};
+const draw=()=>{const last=NM[st.mode]?st.mode:"theory";const se=document.getElementById("score");const sc=se?([...se.children].map(x=>x.textContent.trim()).filter(Boolean).join(" · ")||se.textContent):"";
+hm.innerHTML=`<h2 class="hmh">What do you want to study?</h2><button class="hmc hmgo" data-go="${last}"><small>Continue</small><b>${esc(NM[last])} →</b></button><div class="hmg">${C.map(([m,t,d])=>`<button class="hmc" data-go="${m}"><b>${esc(t)}</b><span>${esc(d)}</span></button>`).join("")}</div>`};
 const setH=on=>{document.body.classList.toggle("home",on);hm.hidden=!on;hb.setAttribute("aria-pressed",on);if(on){md.querySelectorAll("button[data-m]").forEach(b=>b.setAttribute("aria-pressed","false"));draw()}if(typeof crumbH==="function")crumbH();if(typeof crumbS==="function")crumbS()};
 hb.addEventListener("click",e=>{e.stopPropagation();document.body.classList.remove("mopen");const bk=document.getElementById("mbk");if(bk)bk.hidden=true;setH(true);scrollTo(0,0)});
 md.addEventListener("click",e=>{if(e.target.closest("button[data-m]"))setH(false)},true);
 hm.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const t=md.querySelector(`button[data-m=${b.dataset.go}]`);if(t){t.click();scrollTo(0,0)}});
 setH(true);}
 document.addEventListener("click",ev=>{const b=ev.target.closest("#stm .fsg button");if(!b)return;setTimeout(()=>{const pn=document.querySelector("#stm .tpane:not([hidden])");if(!pn)return;const cb=document.getElementById("crumb");const top=cb&&cb.classList.contains("on")?cb.getBoundingClientRect().bottom:0;scrollTo({top:Math.max(0,pn.getBoundingClientRect().top+scrollY-top-8),behavior:"smooth"})},60)});
-{const SV={theory:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>',mcq:'<circle cx="12" cy="12" r="9"/><path d="m8 12.3 2.7 2.6 5-5.4"/>',case:'<rect x="3.5" y="7" width="17" height="12.5" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17"/>',build:'<rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M4 9.5h16M4 14.5h16M10 9.5V20"/>',table:'<path d="M17 5H7l6 7-6 7h10"/>',r:'<path d="m9.5 6 6 6-6 6"/>'};
-const sv=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${SV[n]}</svg>`;
-const NM={theory:"Theory",mcq:"Multiple choice",case:"Case studies",build:"Build the statements",table:"Formula sheet"};
-const DS={theory:"Every topic explained, with its definitions and open questions",mcq:"Test yourself topic by topic, with the rule and the trap",case:"Short cases with a model answer",build:"Step by step: transactions, balance sheet, P&L, cash flow, checks",table:"Every ratio as a formula, with what it means"};
-const hm=document.getElementById("home");
-window.__mdHome=()=>{const last=NM[st.mode]?st.mode:"theory",M=items.mcq,a=M.filter(x=>st.ans[x.id]!==undefined),ok=a.filter(x=>st.ans[x.id]===0).length,ms=Object.keys(st.miss||{}).filter(k=>st.miss[k]&&M.some(x=>x.id===k)).length,pc=a.length?Math.round(ok*100/a.length):0;
- hm.innerHTML=`<button class="mdc" data-go="${last}"><span><small>Continue</small><b>${esc(NM[last])}</b></span>${sv('r')}</button>`+
- `<div class="mds"><div><b>${a.length}</b>answered</div><div><b>${pc}%</b>correct</div><div><b>${ms}</b>to review</div></div><div class="mdb" aria-hidden="true"><i style="width:${M.length?Math.round(a.length*100/M.length):0}%"></i></div>`+
- `<p class="mdh">Study</p><div class="mdl">${Object.keys(NM).map(m=>`<button class="mdi" data-go="${m}"><span class="ic">${sv(m)}</span><span><b>${esc(NM[m])}</b><small>${esc(DS[m])}</small></span>${sv('r')}</button>`).join("")}</div>`};
-/* bottom menu */
-const bn=document.createElement("nav");bn.id="bnav";bn.setAttribute("aria-label","Menu");
-bn.innerHTML=[["home","Home"],["theory","Theory"],["mcq","Quiz"],["case","Cases"],["build","Build"],["table","Formulas"]].map(([k,t])=>`<button data-n="${k}">${t}</button>`).join("");document.body.append(bn);
-const sync=()=>{const cur=document.body.classList.contains("home")?"home":st.mode;bn.querySelectorAll("button").forEach(b=>b.dataset.n===cur?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"))};
-bn.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const n=b.dataset.n;if(n==="home")document.getElementById("homeb").click();else{const t=document.querySelector(`.modes button[data-m=${n}]`);if(t){t.click();scrollTo(0,0)}}sync()});
-new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:["class"]});document.querySelector(".modes").addEventListener("click",()=>setTimeout(sync,0));sync();}
-if(document.body.classList.contains("home"))window.__mdHome();
-
 document.addEventListener("toggle",ev=>{const d=ev.target;if(!(d instanceof HTMLDetailsElement)||!d.open||d.id==="map"||d.closest("#map"))return;const par=(st.mode==="build"||d.closest("#stm"))?null:d.parentElement;if(par)for(const s of par.children)if(s!==d&&s.tagName==="DETAILS"&&s.open&&s.id!=="map")s.open=false;requestAnimationFrame(()=>{const cb=document.getElementById("crumb");const top=cb&&cb.classList.contains("on")?cb.getBoundingClientRect().bottom:0;scrollTo({top:Math.max(0,d.getBoundingClientRect().top+scrollY-top-8),behavior:"smooth"})})},true);
 {const cm=document.querySelector("#crumb .cm"),SH={"Definitions & open questions":"Definitions","Build the statements":"Build","Formula sheet":"Formulas","Case studies":"Cases"};if(cm){const fx=()=>{const t=cm.textContent.trim();if(SH[t]&&matchMedia("(max-width:999px)").matches)cm.textContent=SH[t]};new MutationObserver(fx).observe(cm,{childList:true,characterData:true,subtree:true});fx()}}
 {const c=document.getElementById("crumb"),r2=c&&c.querySelector(".cr2"),mb=document.getElementById("mnu"),hd=document.querySelector("header .in");
